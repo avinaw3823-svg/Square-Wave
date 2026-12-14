@@ -39,5 +39,5 @@ This project bridges abstract quantum formalism and physical intuition by replac
 
 ### 1. Clone the repository
 ```bash
-git clone https://github.com/<your-username>/quantum-wavepacket-visualizer.git
+git clone https://github.com/avinaw3823-svg/quantum-wavepacket-visualizer.git
 cd quantum-wavepacket-visualizer
